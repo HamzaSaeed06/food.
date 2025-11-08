@@ -1,0 +1,32 @@
+.nav-menu{
+    letter-spacing: 1.7px;
+    font-size: 15.5px !important;
+}
+
+.nav-icons{
+    justify-self: end !important;
+}
+
+.start-image{
+    max-height: 100vh;
+}
+
+.hero-1-content{
+    box-shadow: inset 250px 0px 1000px rgb(23, 23, 23);
+}
+
+.card-img-overlay{
+    box-shadow: inset 0px -100px 70px rgb(23, 23, 23);
+}
+
+.searchbar{
+    width: 100%;
+    max-width: 45rem !important;
+}
+
+
+@media (max-width: 576px) {
+ .searchbar{
+    width: 30;
+}
+}
